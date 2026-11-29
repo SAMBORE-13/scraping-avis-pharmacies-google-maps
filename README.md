@@ -143,7 +143,7 @@ Les fichiers de données complets issus de la collecte ne sont pas publiés dire
 Le dépôt pourra contenir des données d'exemple permettant de comprendre la structure de la base sans diffuser l'ensemble des données collectées.
 
 ## Auteure
-Doriane Sambore
+Doriane Samboré
 
 Étudiante en Master Intelligence des Données en Santé
 
