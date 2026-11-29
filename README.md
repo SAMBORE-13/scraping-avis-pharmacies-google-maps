@@ -149,4 +149,4 @@ Doriane Sambore
 
 Université de Strasbourg
 
-Projet réalisé au sein du laboratoire ICube en étroite collaboration avec Louise Meksem et Flora Yoang également étudiantes en Master Intelligence des Données en Santé.
+Projet réalisé au sein du laboratoire ICube en étroite collaboration avec Louise Meksem et Flora Huang également étudiantes en Master Intelligence des Données en Santé.
